@@ -18,7 +18,7 @@ editions:
 - short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0511_000.yaml, hash: 'sha256:011bf4feb1600446f3f9143241fd76e3302fdb7e6fac06ef8855eb4281d422b6'}
+  - {seq: 0, filename: KR6v0511_000.yaml, hash: 'sha256:09a592c7b1dcbec29f3031f6f434b60c9cb305ae49fed77a7d5b41cd7d50d4e0'}
   - {seq: 1, filename: KR6v0511_001.yaml, hash: 'sha256:9054edc2496b8c101666b743186260b3620b8d0157d2443ce9cc77de02e6c9b1'}
   - {seq: 2, filename: KR6v0511_002.yaml, hash: 'sha256:b4ab14296bcee58d32275f4da2d2f9ff93ef7c1c013d1bed940c0a90ec8072eb'}
   - {seq: 3, filename: KR6v0511_003.yaml, hash: 'sha256:c53cce4ec0af904a4ee60b0284acc821c5ef8a1b43dc2625109170ae5cbf01d9'}
@@ -30,7 +30,7 @@ assets:
   - {seq: 9, filename: KR6v0511_009.yaml, hash: 'sha256:2a05c67fbe1d3f6eb405374297419ee1ad2df95be2efe25ae0d795898b700e14'}
   - {seq: 10, filename: KR6v0511_010.yaml, hash: 'sha256:d7bada63c70efc3bc2156996685ac07e70799805a0fa530e79af073bf790dd14'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0511_000.markers.yaml, hash: 'sha256:3b13112cfd06097712bb36e33e3433e0fa58884d015a3716177f9e44088b9c8b'}
+  - {seq: 0, role: markers, filename: assets/KR6v0511_000.markers.yaml, hash: 'sha256:d1be9b345ec2cc82c66c922c9f2a94636e16572d3932236e9c8ed8bd0d7d61f7'}
   - {seq: 1, role: markers, filename: assets/KR6v0511_001.markers.yaml, hash: 'sha256:b4ad8faadbe97d2949f8c3c4ebc9f89c2e74ac1147b7026ca1eb755bdc0890fa'}
   - {seq: 2, role: markers, filename: assets/KR6v0511_002.markers.yaml, hash: 'sha256:0e902a5881af920e4131984087ebbf7103f8ca9b896a87e26b3b52c6386256fe'}
   - {seq: 3, role: markers, filename: assets/KR6v0511_003.markers.yaml, hash: 'sha256:677c15d3ec32e99862d0e747ec2638ebf948141a3c13f939e474fb9d7a721bd1'}
@@ -46,7 +46,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -56,7 +56,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-2
     span:
-    - front
+    - body
     - 531
     - 531
   label: 卷首
@@ -66,7 +66,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-3
     span:
-    - front
+    - body
     - 531
     - 531
   label: 原序
@@ -76,7 +76,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-4
     span:
-    - front
+    - body
     - 837
     - 837
   label: 重刻序
@@ -86,7 +86,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-5
     span:
-    - front
+    - body
     - 1151
     - 1151
   label: 寺圖
@@ -96,7 +96,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0511_GA_000-mulu-6
     span:
-    - front
+    - body
     - 1156
     - 1156
   label: 總目
@@ -4932,7 +4932,7 @@ table_of_contents:
   label: 香市會集
   type: mulu
   level: 1
-hash: sha256:2640a2d979c059beb4d301df90aa7a9565910e265290927fa446c935a9fd18ea
+hash: sha256:7ab0ca7bb1708550b793bf27a4233ac43a6c0242ef9c0271010e649187ca0def
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
